@@ -1958,6 +1958,95 @@ Seleccionar un punto en el entorno e trabajo y ver centro.</li>
 
 
 
+
+                <!-- ***************ETIQUETA   ********************************** -->
+
+                 <details class="detallescard"> <summary class="sumario">
+                    <h2 class="puntero"> Posicionamiento de puntos: Jointtarget, instrucciones  offs</h2></summary>
+                    <h3>TARGET</h3>
+
+<p>Al crear un punto desde programar posición y estando seleccionado MoveJ o MoveL en la plantilla de instrucciones se crea un punto Target con sus coordenadas</p>
+
+                     <img class="imagen" src="imagen/tem_jointarger01.png" alt="JointTarget"><br>
+                     <h3>JointTarget</h3>
+
+<p>Al crear un punto desde programar posición y estando seleccionado MoveAbsJ en la plantilla de instrucciones se crea un punto JointTarget definido por los angulos de los ejes del robot</p>
+<p>Los angulos de ejes del robot se pueden obtener en robotStudio en la vista diseño desde el menú contextual del robot-> movimiento de ejes de mecanismos</p>
+ <img class="imagen" src="imagen/tem_jointarger02.png" alt="JointTarget"><br>
+
+
+                     <iframe width="560" height="315" src="https://www.youtube.com/embed/E2Xpw1rcYuQ?si=a82NhqttPxcziEXO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  
+<p> Los puntos creados por JointTarget tiene la siguiente forma</p>
+
+<p>    CONST jointtarget JointTarget_1:=[[0,0,0,0,30,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]];</p>
+<p>y solo admite como instrucción de movimiento MoveAbsJ</p>
+<p>  MoveAbsJ JointTarget_1,v1000,z100,MyTool\WObj:=wobj0;</p>
+
+
+
+
+
+  <h3>Función Offs en RAPID (ABB)</h3>
+
+    <p>
+        La función <strong>Offs</strong> del lenguaje RAPID de ABB
+        se utiliza para <strong>desplazar una posición respecto a
+        un punto de referencia</strong>, aplicando un desplazamiento
+        en los ejes X, Y y Z.
+    </p>
+
+    
+
+    <h4>Sintaxis</h4>
+
+    <pre><code>Offs(punto, desplazamientoX, desplazamientoY, desplazamientoZ)</code></pre>
+
+    <h4>Ejemplo práctico</h4>
+
+    <pre><code>MoveL Offs(p10, 100, 0, 50), v100, z10, tool0;</code></pre>
+
+    <p><strong>Explicación:</strong></p>
+
+    <ul>
+        <li><strong>p10:</strong> posición de referencia previamente definida.</li>
+        <li><strong>100:</strong> desplazamiento de +100 mm en el eje X.</li>
+        <li><strong>0:</strong> no se produce desplazamiento en el eje Y.</li>
+        <li><strong>50:</strong> desplazamiento de +50 mm en el eje Z.</li>
+        <li><strong>v100:</strong> velocidad de movimiento de 100 mm/s.</li>
+        <li><strong>z10:</strong> zona de aproximación al punto.</li>
+        <li><strong>tool0:</strong> herramienta utilizada.</li>
+    </ul>
+
+    <h4>¿Para qué se utiliza?</h4>
+
+    <p>La función <strong>Offs</strong> es especialmente útil para:</p>
+
+    <ul>
+        <li>Realizar movimientos paralelos a una trayectoria.</li>
+        <li>Desplazar posiciones sin modificar los puntos originales.</li>
+        <li>Programar operaciones repetitivas, como colocar piezas
+            en diferentes posiciones.</li>
+        <li>Crear trayectorias de aproximación y retirada.</li>
+    </ul>
+
+    <p>
+        <strong>Importante:</strong> Offs no modifica el punto original,
+        sino que calcula una nueva posición aplicando los
+        desplazamientos indicados.
+    </p>
+
+ 
+
+
+
+
+
+
+                     <input class="boton" type="button" value="cerrar todas las cuestiones" onClick="location.reload();">
+                      </details>               
+                     
+
                 <!-- ***************ETIQUETA   ********************************** -->
 
                 <!--   <details class="detallescard"> <summary class="sumario">

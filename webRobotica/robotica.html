@@ -339,7 +339,212 @@
                 
                
                
-               
+                             <!-- ***********************Caja 2026-p6*********************** -->
+                <section class="section_naranja">
+
+                    <a name="2026-p6"></a>
+                      
+                    <details class="detalles">
+                        <summary class="sumario">
+                           
+                            <h2 class="puntero">
+      2026-p6 *Automatización del llenado y retirada de un vaso
+</h2>  </summary>
+         <p>
+          
+        
+
+    <h3>1. Objetivo de la práctica</h3>
+    <p>
+        Diseñar, programar y simular una aplicación robotizada
+        que permita realizar automáticamente el llenado de un vaso
+        y su posterior retirada mediante un robot industrial ABB.
+    </p>
+
+    <h3>2. Descripción del funcionamiento</h3>
+    <p>
+        El sistema deberá realizar la siguiente secuencia de trabajo:
+    </p>
+    <ol>
+        <li>El proceso comenzará al pulsar un botón de inicio.</li>
+        <li>El robot se desplazará hasta la posición de llenado del vaso.</li>
+        <li>Se activará el sistema de llenado durante 5 segundos.</li>
+        <li>Finalizado el llenado, el robot retirará el vaso mediante un palet.</li>
+        <li>El robot regresará a su posición de origen.</li>
+    </ol>
+
+    <h3>3. Preparación de la estación en RobotStudio</h3>
+
+    <h4>3.1. Configuración de entradas y salidas</h4>
+    <p>
+        Antes de comenzar la programación, crea y configura
+        las entradas y salidas digitales necesarias para
+        controlar el funcionamiento de la instalación.
+    </p>
+
+    <h4>3.2. Creación de la mesa y el vaso</h4>
+    <ul>
+        <li>
+            Crea una mesa de dimensiones
+            <strong>400 × 500 × 200 mm</strong>.
+        </li>
+        <li>
+            Desplaza la mesa <strong>400 mm en el eje X</strong>
+            respecto a su centro.
+        </li>
+        <li>
+            Sitúa el vaso en las coordenadas
+            <strong>X = 500, Y = 0, Z = 200 mm</strong>.
+        </li>
+        <li>
+            Configura las propiedades físicas necesarias
+            para simular correctamente la interacción
+            entre el robot, el vaso y el palet.
+        </li>
+    </ul>
+
+    <h3>4. Creación de posiciones desde la estación</h3>
+    <p>
+        Utilizando las herramientas de RobotStudio,
+        crea las siguientes posiciones:
+    </p>
+
+    <ol>
+        <li>
+            <strong>Posición de origen:</strong>
+            define la posición inicial del robot
+            mediante un JointTarget.
+        </li>
+        <li>
+            <strong>Posición de llenado:</strong>
+            crea un punto que permita situar la herramienta
+            lo más perpendicular posible al vaso.
+        </li>
+        <li>
+            <strong>Posición de entrada del palet:</strong>
+            establece un punto de aproximación seguro
+            para iniciar la recogida del vaso.
+        </li>
+        <li>
+            <strong>Posición de recogida:</strong>
+            define el punto en el que el palet queda
+            correctamente situado para recoger el vaso.
+        </li>
+    </ol>
+
+    <h3>5. Programación en RAPID</h3>
+
+    <h4>5.1. Organización del programa</h4>
+    <p>
+        El programa deberá estar dividido en dos procedimientos
+        independientes:
+    </p>
+
+    <ul>
+        <li>
+            <strong>Procedimiento de llenado:</strong>
+            controlará el desplazamiento hasta el vaso,
+            la activación del llenado durante 5 segundos
+            y la finalización de esta operación.
+        </li>
+        <li>
+            <strong>Procedimiento de retirada:</strong>
+            controlará la recogida, el desplazamiento
+            y la retirada del vaso mediante el palet.
+        </li>
+    </ul>
+
+    <h4>5.2. Creación de puntos adicionales en RAPID</h4>
+    <p>
+        Además de las posiciones creadas desde la estación,
+        define mediante RAPID los puntos necesarios
+        para realizar los siguientes movimientos:
+    </p>
+
+    <ol>
+        <li>
+            <strong>Subida del palet:</strong>
+            movimiento vertical para elevar el vaso.
+        </li>
+        <li>
+            <strong>Desplazamiento:</strong>
+            traslado del vaso hasta la zona de retirada.
+        </li>
+        <li>
+            <strong>Bajada:</strong>
+            movimiento vertical para depositar el vaso.
+        </li>
+        <li>
+            <strong>Retirada del palet:</strong>
+            movimiento de separación del palet
+            una vez depositado el vaso.
+        </li>
+    </ol>
+
+    <h3>6. Simulación y comprobación</h3>
+    <p>
+        Ejecuta el programa completo en RobotStudio
+        y comprueba que:
+    </p>
+
+    <ul>
+        <li>La secuencia comienza al pulsar el botón de inicio.</li>
+        <li>El llenado permanece activo exactamente 5 segundos.</li>
+        <li>Los movimientos se realizan en el orden establecido.</li>
+        <li>El vaso se recoge, desplaza y deposita correctamente.</li>
+        <li>No se producen colisiones durante los movimientos.</li>
+        <li>El robot regresa a la posición de origen.</li>
+    </ul>
+
+    <h3>7. Ejecución en el robot real</h3>
+    <p>
+        Una vez completada y verificada la simulación,
+        transfiere y ejecuta el programa en el robot real.
+    </p>
+
+    <p>
+        Utilizando la <strong>FlexPendant</strong>,
+        realiza los ajustes necesarios en las posiciones
+        y trayectorias para adaptar el programa
+        a las condiciones reales de la instalación.
+    </p>
+
+    <p>
+        Antes de ejecutar el ciclo completo,
+        comprueba las posiciones y los movimientos
+        a velocidad reducida, respetando las
+        condiciones de seguridad del robot.
+    </p>
+
+    <p>
+        <strong>Tiempo máximo para la puesta en marcha
+        en el robot real: 10 minutos.</strong>
+    </p>
+
+    <h3>8. Tiempo disponible</h3>
+    <p>
+        <strong>Duración total de la práctica:
+        1 hora y 30 minutos.</strong>
+    </p>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+                      
+
+   <br><a href="#contenedor">INICIO</a>
+                    </details>
+                </section>
+                <!-- fin practica  -->     
                
                
                
