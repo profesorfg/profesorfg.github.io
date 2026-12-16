@@ -160,6 +160,117 @@
                     <input class="boton" type="button" value="cerrar todas las cuestiones" onClick="location.reload();">
                 </details>
                 <!-- fin practica-->
+                
+                
+                
+                
+                
+                           
+                    <!-- ***************Control de Llenado y Vaciado de un Depósito********************************* -->
+                <details class="detallescard">
+                    <summary class="sumario">
+                        <h2 class="puntero">Control de Llenado y Vaciado de un Depósito
+                            <img class="imagen" src="imagenes/ssp-deposito_llenado.png" alt="Llenado deposito">
+                        </h2>
+                    </summary>
+                    <h3>Control de Llenado y Vaciado de un Depósito</h3>
+                    <a name="llenado"></a>
+                    <br>
+                    <p>
+Se dispone de una instalación formada por un depósito, una bomba de llenado,
+una electroválvula de vaciado y dos sensores de caudal que permiten medir el
+volumen de líquido que entra y sale del depósito.
+</p>
+
+<p>
+Los sensores generan un pulso por cada litro de líquido detectado:
+</p>
+
+<ul>
+    <li><strong>I0.4</strong>: Sensor de entrada. Cuenta los litros que entran en el depósito.</li>
+    <li><strong>I0.5</strong>: Sensor de salida. Cuenta los litros que salen del depósito.</li>
+</ul>
+
+<p>
+Además, la instalación dispone de una botonera con cuatro pulsadores conectados
+a las siguientes entradas:
+</p>
+
+<ul>
+    <li><strong>I0.0</strong>: Selección de llenado de 1 litro.</li>
+    <li><strong>I0.1</strong>: Selección de llenado de 5 litros.</li>
+    <li><strong>I0.2</strong>: Selección de llenado de 10 litros.</li>
+    <li><strong>I0.3</strong>: Vaciado del depósito.</li>
+</ul>
+
+<h3>Funcionamiento</h3>
+
+<ol>
+    <li>
+        Partiendo de un depósito vacío, al pulsar:
+        <ul>
+            <li><strong>I0.0</strong>, la bomba deberá llenarlo con 1 litro.</li>
+            <li><strong>I0.1</strong>, la bomba deberá llenarlo con 5 litros.</li>
+            <li><strong>I0.2</strong>, la bomba deberá llenarlo con 10 litros.</li>
+        </ul>
+    </li>
+
+    <li>
+        La cantidad de líquido introducida se controlará mediante el contador de
+        pulsos procedente del sensor conectado a <strong>I0.4</strong>.
+    </li>
+
+    <li>
+        Una vez completado el llenado seleccionado, no se permitirá realizar una
+        nueva operación de llenado hasta que el depósito haya sido vaciado por
+        completo.
+    </li>
+
+    <li>
+        Para vaciar el depósito, el operario deberá pulsar el pulsador conectado
+        a <strong>I0.3</strong>. Esta acción activará una electroválvula que permitirá
+        la salida del líquido almacenado.
+    </li>
+
+    <li>
+        El vaciado se controlará mediante el contador de pulsos procedente del
+        sensor conectado a <strong>I0.5</strong>. Cuando el número de litros salidos
+        sea igual al volumen almacenado en el depósito, este se considerará vacío
+        y quedará habilitada una nueva operación de llenado.
+    </li>
+</ol>
+
+<h3>Se pide</h3>
+
+<p>
+Desarrollar el programa de automatización necesario para controlar el llenado y
+vaciado del depósito, utilizando los contadores adecuados y garantizando que no
+sea posible realizar un nuevo llenado mientras el depósito contenga líquido.
+</p>
+
+
+                    <br><a href="#contenedor">INICIO</a>
+                    <input class="boton" type="button" value="cerrar todas las cuestiones" onClick="location.reload();">
+                </details>
+                <!-- fin practica--> 
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
 
                 <a name="prac5"></a><br><br><br>
                 <!-- ***************PUERTA CORREDERA ratio 5.5 ****************************** -->
